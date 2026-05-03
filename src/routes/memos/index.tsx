@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 
-import MemoList from '@/features/memo/list/MemoList';
+import MemoList from './-components/list/MemoList';
 
 type memoListSearchParams = {
   q?: string;

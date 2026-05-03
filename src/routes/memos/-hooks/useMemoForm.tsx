@@ -3,9 +3,9 @@ import { useState, type SubmitEvent } from 'react';
 import { useLocalStorage } from 'react-use';
 import { toast } from 'sonner';
 
-import type { Memo, MemoDto } from '@/types/Memo';
-
 import { MEMOS_KEY } from '@/constants/memo';
+
+import type { Memo, MemoDto } from '../-types/Memo';
 
 export function useMemoAdd() {
   const router = useRouter();

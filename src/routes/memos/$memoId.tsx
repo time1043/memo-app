@@ -1,11 +1,12 @@
 import { createFileRoute, notFound } from '@tanstack/react-router';
 
-import type { Memo } from '@/types/Memo';
-
+import NotFound from '@/components/error/NotFound';
 import { MEMOS_KEY } from '@/constants/memo';
-import MemoForm from '@/features/memo/form/MemoForm';
-import { useMemoEdit } from '@/hooks/memo/useMemoForm';
-import NotFound from '@/ui/error/NotFound';
+
+import type { Memo } from './-types/Memo';
+
+import MemoForm from './-components/form/MemoForm';
+import { useMemoEdit } from './-hooks/useMemoForm';
 
 // https://tanstack.com/router/latest/docs/guide/path-params#path-params-in-loaders
 // https://tanstack.com/router/latest/docs/guide/path-params#path-params-in-components

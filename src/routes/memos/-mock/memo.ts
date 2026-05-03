@@ -1,4 +1,4 @@
-import type { Memo } from '@/types/Memo';
+import type { Memo } from '../-types/Memo';
 
 export const mockMemoList: Memo[] = [
   {

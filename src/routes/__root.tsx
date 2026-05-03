@@ -2,9 +2,9 @@ import { createRootRoute, Outlet } from '@tanstack/react-router';
 import { TanStackRouterDevtools } from '@tanstack/react-router-devtools';
 import { Toaster } from 'sonner';
 
-import ButtomNav from '@/ui/ButtomNav';
-import NotFound from '@/ui/error/NotFound';
-import Navbar from '@/ui/Navbar';
+import ButtomNav from '@/components/ButtomNav';
+import NotFound from '@/components/error/NotFound';
+import Navbar from '@/components/Navbar';
 
 export const Route = createRootRoute({
   component: RootLayout,

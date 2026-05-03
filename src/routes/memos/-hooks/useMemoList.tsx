@@ -3,10 +3,11 @@ import { useEffect, useState, type SubmitEvent } from 'react';
 import { useLocalStorage } from 'react-use';
 import { toast } from 'sonner';
 
-import type { Memo } from '@/types/Memo';
-
 import { MEMOS_KEY } from '@/constants/memo';
-import { mockMemoList } from '@/mock/memo';
+
+import type { Memo } from '../-types/Memo';
+
+import { mockMemoList } from '../-mock/memo';
 
 export function useMemoList({ q }: { q?: string }) {
   const navigate = useNavigate();

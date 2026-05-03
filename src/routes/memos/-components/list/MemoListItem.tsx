@@ -6,9 +6,9 @@ import ListItemText from '@mui/material/ListItemText';
 import { useNavigate } from '@tanstack/react-router';
 import { useState } from 'react';
 
-import type { Memo } from '@/types/Memo';
+import ConfirmDialog from '@/components/ConfirmDialog';
 
-import ConfirmDialog from '@/ui/ConfirmDialog';
+import type { Memo } from '../../-types/Memo';
 
 type MemoListItemProps = {
   memoItem: Memo;

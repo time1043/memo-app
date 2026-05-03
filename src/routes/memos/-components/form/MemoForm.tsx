@@ -2,7 +2,7 @@ import type { ChangeEvent, Dispatch, SetStateAction, SubmitEvent } from 'react';
 
 import { Box, Button, Stack, TextField } from '@mui/material';
 
-import type { MemoDto } from '@/types/Memo';
+import type { MemoDto } from '../../-types/Memo';
 
 type MemoFormProps = {
   memo: MemoDto;

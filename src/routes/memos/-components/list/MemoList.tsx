@@ -2,8 +2,7 @@ import { Box, colors } from '@mui/material';
 import List from '@mui/material/List';
 import { Link } from '@tanstack/react-router';
 
-import { useMemoList } from '@/hooks/memo/useMemoList';
-
+import { useMemoList } from '../../-hooks/useMemoList';
 import MemoListItem from './MemoListItem';
 import MemoSearch from './MemoSearch';
 
